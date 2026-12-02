@@ -1,11 +1,11 @@
 :root {
-  --bg: #06080b;
-  --card: rgba(255, 255, 255, 0.045);
-  --card-hi: rgba(255, 255, 255, 0.075);
-  --line: rgba(255, 255, 255, 0.08);
-  --text: #eef2f6;
-  --muted: #8a94a3;
-  --dim: #5b6472;
+  --bg: #09060f;
+  --card: rgba(157, 0, 255, 0.075);
+  --card-hi: rgba(157, 0, 255, 0.13);
+  --line: rgba(192, 132, 252, 0.16);
+  --text: #f5efff;
+  --muted: #b6a5c9;
+  --dim: #78658d;
   --cpu: #2dd4bf;
   --gpu: #84cc16;
   --ram: #a78bfa;
@@ -13,7 +13,7 @@
   --up: #60a5fa;
   --ok: #22c55e;
   --err: #ef4444;
-  --ambient: 45, 212, 191;
+  --ambient: 157, 0, 255;
   --pad-l: max(14px, env(safe-area-inset-left));
   --pad-r: max(14px, env(safe-area-inset-right));
   color-scheme: dark;
