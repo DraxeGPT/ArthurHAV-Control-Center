@@ -948,7 +948,7 @@ body.solo #general > h2, body.solo #general > .lead { display: none; }
         <label class="check"><input type="checkbox" data-bind="display.keepAwake"> <span data-i18n="s.kiosk.keepAwake">Keep the phone awake: turn off Android's screen saver (it starts on the charger) and keep the screen on while plugged in (set over USB)</span></label>
         <label class="check"><input type="checkbox" data-bind="display.openOnConnect"> <span data-i18n="s.kiosk.openOnConnect">Open ArthurHAV Control Center when the phone is plugged in: wake the phone and bring the panel to the front whenever it connects over USB (turn off to open it yourself, for a phone you also use for app testing)</span></label>
         <label class="check"><input type="checkbox" data-bind="display.wakeOnUnlock"> <span data-i18n="s.kiosk.wakeOnUnlock">Wake and unlock: when ArthurHAV Control Center opens over USB, step over a swipe-only lock screen (a PIN, pattern or password is never passed)</span></label>
-        <label class="check" id="followComputerLockOption" style="display:none"><input type="checkbox" data-bind="display.followComputerLock"> <span data-i18n="s.kiosk.followLock">Follow the computer lock: turn the phone screen off when macOS locks; wake it and open PhoneBox when macOS unlocks (ADB required; unlock phones secured by a PIN or password manually)</span></label>
+        <label class="check" id="followComputerLockOption" style="display:none"><input type="checkbox" data-bind="display.followComputerLock"> <span data-i18n="s.kiosk.followLock">Follow the computer lock: turn the phone screen off when macOS locks; wake it and open ArthurHAV Control Center when macOS unlocks (ADB required; unlock phones secured by a PIN or password manually)</span></label>
         <label class="check"><input type="checkbox" data-bind="display.lockPhoneWithShortcut"> <span data-i18n="s.kiosk.lockPhoneWithShortcut">Sleep the phone with the Lock shortcut: also turn the phone screen off whenever the Lock shortcut is run (ADB required)</span></label>
       </div>
 
@@ -975,7 +975,7 @@ body.solo #general > h2, body.solo #general > .lead { display: none; }
 
       <div class="card" data-status="batteries.corsair" data-area="device" id="deviceBatteriesCard">
         <h3 data-i18n="s.devBatteries.title">Device batteries</h3>
-        <p class="hint" style="margin:0 0 12px" data-i18n="s.devBatteries.corsairHint">Show Corsair wireless headsets, mice and keyboards on the Device batteries widget (off by default). PhoneBox then asks their USB receiver, or the device on its cable, for the battery level and charging state. Nothing is changed on the device, and iCUE keeps working.</p>
+        <p class="hint" style="margin:0 0 12px" data-i18n="s.devBatteries.corsairHint">Show Corsair wireless headsets, mice and keyboards on the Device batteries widget (off by default). ArthurHAV Control Center then asks their USB receiver, or the device on its cable, for the battery level and charging state. Nothing is changed on the device, and iCUE keeps working.</p>
         <div class="row"><label class="switch"><input type="checkbox" data-bind="batteries.corsair" aria-labelledby="corsairBatteriesLabel"><span></span></label> <span id="corsairBatteriesLabel" data-i18n="s.devBatteries.corsair">Read Corsair device batteries</span></div>
       </div>
 
@@ -1008,9 +1008,9 @@ body.solo #general > h2, body.solo #general > .lead { display: none; }
 
       <div class="card" data-area="device" id="bridgeCard" style="display:none">
         <h3 data-i18n="s.bridge.title">Phone bridge</h3>
-        <p class="hint" style="margin:0 0 12px" data-i18n="s.bridge.hint">Share what you copy between this Mac and the paired phone (off by default). The text goes only to your own phone over the PhoneBox link and is not stored. The PhoneBox app has its own Phone bridge switch, and both must be on.</p>
+        <p class="hint" style="margin:0 0 12px" data-i18n="s.bridge.hint">Share what you copy between this Mac and the paired phone (off by default). The text goes only to your own phone over the ArthurHAV Control Center link and is not stored. The PhoneBox app has its own Phone bridge switch, and both must be on.</p>
         <div class="row" style="margin-bottom:8px"><label class="switch"><input type="checkbox" data-bind="bridge.clipboard" aria-labelledby="bridgeClipboardLabel"><span></span></label> <span id="bridgeClipboardLabel" data-i18n="s.bridge.clipboard">Share the clipboard with the phone (plain text, both ways)</span></div>
-        <p id="bridgeRefused" hidden style="margin:4px 0 8px;font-size:13px;color:var(--warn)" data-i18n="s.bridge.refused">macOS gave PhoneBox no text from the clipboard, so what you copy is not reaching the phone. Allow PhoneBox to paste in System Settings › Privacy &amp; Security.</p>
+        <p id="bridgeRefused" hidden style="margin:4px 0 8px;font-size:13px;color:var(--warn)" data-i18n="s.bridge.refused">macOS gave ArthurHAV Control Center no text from the clipboard, so what you copy is not reaching the phone. Allow ArthurHAV Control Center to paste in System Settings › Privacy &amp; Security.</p>
         <div class="row" style="margin-bottom:8px"><label class="switch"><input type="checkbox" id="bridgeNotifications" data-bind="bridge.notifications" aria-labelledby="bridgeNotificationsLabel"><span></span></label> <span id="bridgeNotificationsLabel" data-i18n="s.bridge.notifications">Show phone notifications on this Mac (calls, messages and the apps you choose on the phone)</span></div>
         <label class="check"><input type="checkbox" id="bridgeCopyCodes" data-bind="bridge.copyCodes"> <span data-i18n="s.bridge.copyCodes">Copy one-time codes from messages to this Mac's clipboard</span></label>
         <div class="row" style="margin-top:8px"><button class="btn sm" id="bridgeTest" onclick="bridgeTest()" data-i18n="s.bridge.test">Send a test notification</button></div>
