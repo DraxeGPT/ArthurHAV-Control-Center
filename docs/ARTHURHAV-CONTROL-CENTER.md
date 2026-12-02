@@ -49,3 +49,12 @@ Este proyecto deriva de [PhoneBox](https://github.com/ersinkoc/phonebox), de Ers
 - El nombre de la aplicación Android y su acceso rápido usan la marca ArthurHAV.
 - El editor de escritorio muestra **ArthurHAV Control Center** y usa violeta como color de acento predeterminado.
 - Los nombres técnicos internos del agente y las integraciones originales se conservan para reducir cambios innecesarios en la compatibilidad.
+
+
+## App icon, Android launch appearance, and Windows agent
+
+- The Android launcher icon now uses a compact ArthurHAV monitor mark in lavender and white on a deep-violet surface.
+- The Quick Settings tile uses a simplified matching monitor symbol.
+- Android's native launch/window background, status bar, and navigation bar use the brand background color (#09060F), including the Android 9+ theme variant.
+- The Windows agent's product metadata identifies it as ArthurHAV Control Center by ArthurHAV. Its tray menu heading and English fallback tooltip use the ArthurHAV name.
+- The original embedded Windows tray icon file (phonebox.ico) is retained for now; it is a binary asset and has not yet been replaced. The original technical project identifiers and connection behavior remain unchanged.
