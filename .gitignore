@@ -57,10 +57,8 @@ tools/ui-tests/test-results/
 *.log
 *.txt
 
-# ArthurHAV private documentation: keep plaintext and temporary files out of Git
+# ArthurHAV private documentation: plaintext and temporary files stay local
 /private-docs/*
-!/private-docs/README.md
-!/private-docs/*.age
 /private-docs/*.md
 /private-docs/*.txt
 /private-docs/*.json
@@ -68,3 +66,5 @@ tools/ui-tests/test-results/
 /private-docs/*.pdf
 /private-docs/*.tmp
 /private-docs/*.bak
+!/private-docs/README.md
+!/private-docs/*.age
