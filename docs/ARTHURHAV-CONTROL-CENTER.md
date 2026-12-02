@@ -43,3 +43,9 @@ Las plantillas son distribuciones de widgets existentes. No instalan OBS, Steam,
 ## Créditos y licencia
 
 Este proyecto deriva de [PhoneBox](https://github.com/ersinkoc/phonebox), de Ersin KOÇ. Consulta el archivo `LICENSE` de la raíz para los términos completos de la licencia original. Las modificaciones de marca y las plantillas ArthurHAV se mantienen separadas de la autoría del proyecto base.
+## Identidad en la aplicación
+
+- El panel Android muestra el título **ArthurHAV Control Center**.
+- El nombre de la aplicación Android y su acceso rápido usan la marca ArthurHAV.
+- El editor de escritorio muestra **ArthurHAV Control Center** y usa violeta como color de acento predeterminado.
+- Los nombres técnicos internos del agente y las integraciones originales se conservan para reducir cambios innecesarios en la compatibilidad.
