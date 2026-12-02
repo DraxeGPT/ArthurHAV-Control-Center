@@ -2097,3 +2097,67 @@ body.controls-top .ap-foot { order: -1; margin-bottom: 4px; }
 .pt-note { margin: auto; font-size: 12px; color: var(--muted); text-align: center; padding: 0 8px; }
 .pt-est { font-size: 10px; color: var(--muted); opacity: .85; text-align: center; }
 .pt-note[hidden], .pt-est[hidden], .pt-next[hidden], .pt-list[hidden] { display: none; }
+
+/* ---------- ArthurHAV navigation finish ---------- */
+/* Keep page navigation readable, tactile and aligned with the Control Center identity. */
+#dots.pagebar {
+  background: rgba(9, 6, 15, .94);
+  border-color: rgba(192, 132, 252, .24);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, .38), inset 0 1px 0 rgba(255, 255, 255, .045);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+#dots.pagebar .dot {
+  transition: color .18s ease, background .18s ease, box-shadow .18s ease;
+}
+#dots.pagebar .dot.on {
+  color: #fff;
+  background: linear-gradient(135deg, rgba(157, 0, 255, .28), rgba(112, 0, 221, .16));
+  box-shadow: inset 0 0 0 1px rgba(192, 132, 252, .22);
+}
+#dots.pagebar .dot.on .dot-ic { color: #d8b4fe; }
+#dots.pagebar .dot:active { background-color: rgba(157, 0, 255, .2); }
+#dots.pagebar .page-all, #dots.pagebar .page-pause {
+  color: var(--muted);
+  border-radius: 10px;
+}
+#dots.pagebar .page-all:active, #dots.pagebar .page-pause:active {
+  color: #fff;
+  background: rgba(157, 0, 255, .2);
+}
+#dots:not(.pagebar) i {
+  background: rgba(192, 132, 252, .32);
+}
+#dots:not(.pagebar) .dot.on i {
+  background: #c084fc;
+  box-shadow: 0 0 10px rgba(157, 0, 255, .5);
+}
+#ptitle {
+  color: #f5efff;
+  background: rgba(9, 6, 15, .94);
+  border-color: rgba(192, 132, 252, .26);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .32), 0 0 18px rgba(157, 0, 255, .1);
+}
+#overview {
+  background:
+    radial-gradient(65% 45% at 50% 0%, rgba(157, 0, 255, .13), transparent 72%),
+    #09060f;
+}
+.ov-tile {
+  background: linear-gradient(145deg, rgba(157, 0, 255, .09), rgba(255, 255, 255, .018));
+  border-color: rgba(192, 132, 252, .16);
+  transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+.ov-tile.on {
+  border-color: rgba(192, 132, 252, .72);
+  background: linear-gradient(145deg, rgba(157, 0, 255, .2), rgba(112, 0, 221, .08));
+  box-shadow: 0 0 0 1px rgba(157, 0, 255, .22), 0 8px 24px rgba(0, 0, 0, .24);
+}
+.ov-map span {
+  background: rgba(192, 132, 252, .09);
+}
+.ov-name b { color: #c084fc; }
+@media (prefers-reduced-motion: reduce) {
+  #dots.pagebar .dot, .ov-tile { transition: none; }
+}
+
