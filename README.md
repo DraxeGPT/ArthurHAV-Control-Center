@@ -47,6 +47,8 @@ Windows, Linux and macOS. No root, PhoneBox account or cloud service required.</
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
 </p>
 
+<p align="center"><a href="docs/ARTHURHAV-CONTROL-CENTER.md"><b>ArthurHAV Control Center · Personalization guide</b></a></p>
+
 <p align="center"><img src="docs/hero-0.6.png" width="900" alt="PhoneBox on three phones showing automation, home and planner pages"><br>
 <sub>Example layouts with demo data.</sub></p>
 
