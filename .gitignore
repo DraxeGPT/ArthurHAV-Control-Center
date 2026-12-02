@@ -53,18 +53,21 @@ tools/ui-tests/test-results/
 /.wrongstack/*
 !/.wrongstack/project.json
 
-
 *.log
 *.txt
 
-# ArthurHAV private documentation: plaintext and temporary files stay local
+# ArthurHAV private documentation:
+# Local plaintext is ignored recursively; only README policy files and age ciphertext may be committed.
 /private-docs/*
-/private-docs/*.md
-/private-docs/*.txt
-/private-docs/*.json
-/private-docs/*.docx
-/private-docs/*.pdf
-/private-docs/*.tmp
-/private-docs/*.bak
+!/private-docs/
+!/private-docs/*/
+/private-docs/**/*.md
+/private-docs/**/*.txt
+/private-docs/**/*.json
+/private-docs/**/*.docx
+/private-docs/**/*.pdf
+/private-docs/**/*.tmp
+/private-docs/**/*.bak
 !/private-docs/README.md
+!/private-docs/**/*.age
 !/private-docs/*.age
