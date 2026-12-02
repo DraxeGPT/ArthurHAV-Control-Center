@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <style name="Theme.DeskPanel" parent="android:Theme.Material.NoActionBar.Fullscreen">
-        <item name="android:windowBackground">@android:color/black</item>
-        <item name="android:statusBarColor">@android:color/black</item>
-        <item name="android:navigationBarColor">@android:color/black</item>
+        <item name="android:windowBackground">@color/arthurhav_background</item>
+        <item name="android:statusBarColor">@color/arthurhav_background</item>
+        <item name="android:navigationBarColor">@color/arthurhav_background</item>
+        <item name="android:windowLightStatusBar">false</item>
     </style>
-    <color name="ic_bg">#0F1318</color>
+    <color name="arthurhav_background">#09060F</color>
+    <color name="ic_bg">#170922</color>
 </resources>
